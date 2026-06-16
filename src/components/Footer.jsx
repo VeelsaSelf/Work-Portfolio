@@ -67,7 +67,7 @@ export const Footer = () => {
 
             {/* Branding */}
             <motion.div variants={itemVariants} className="space-y-4">
-              <h3 className="text-xl font-bold text-gray-900 dark:text-white">LoopNexus</h3>
+              <h3 className="text-xl font-bold text-gray-900 dark:text-white">Satriya Bima</h3>
               <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
                 UI/UX Designer & Frontend Developer crafting beautiful digital experiences.
               </p>
@@ -159,7 +159,7 @@ export const Footer = () => {
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
           >
-            <p>© {currentYear} LoopNexus. All rights reserved.</p>
+            <p>© {currentYear} Satriya Bima. All rights reserved.</p>
             <div className="flex items-center space-x-6">
               <a href="#" className="hover:text-gray-900 dark:hover:text-white transition-colors">Privacy</a>
               <a href="#" className="hover:text-gray-900 dark:hover:text-white transition-colors">Terms</a>

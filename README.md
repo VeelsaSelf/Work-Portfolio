@@ -1,4 +1,4 @@
-# LoopNexus — Personal Portfolio Website
+# Satriya Bima — Personal Portfolio Website
 
 <div align="center">
   <br />
@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/-Framer Motion-EF0091?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
     <img src="https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   </div>
-  <h3 align="center">Portfolio website milik LoopNexus — UI/UX Designer & Frontend Developer</h3>
+  <h3 align="center">Portfolio website milik Satriya Bima — UI/UX Designer & Frontend Developer</h3>
   <br />
 </div>
 
@@ -27,7 +27,7 @@
 
 ## 🚀 Tentang Proyek
 
-**LoopNexus** adalah website portfolio pribadi yang dibangun menggunakan **React**, **TypeScript**, dan **TailwindCSS**. Portfolio ini menampilkan keahlian di bidang UI/UX Design dan Frontend Development, lengkap dengan showcase project, testimonial klien, dan form kontak.
+**Satriya Bima** adalah website portfolio pribadi yang dibangun menggunakan **React**, **TypeScript**, dan **TailwindCSS**. Portfolio ini menampilkan keahlian di bidang UI/UX Design dan Frontend Development, lengkap dengan showcase project, testimonial klien, dan form kontak.
 
 > _"I design intuitive user experiences and bring them to life with clean, scalable code."_
 
@@ -170,7 +170,7 @@ src/
 
 ## 👤 Author
 
-**LoopNexus**
+**Satriya Bima**
 - GitHub: [@VeelsaSelf](https://github.com/VeelsaSelf)
 - Location: Malang, East Java, Indonesia
 - Email: example@gmail.com

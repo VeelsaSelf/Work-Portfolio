@@ -15,8 +15,8 @@ export const AboutSection = () => {
   ];
 
   const techStack = [
-    { category: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "Tailwind CSS"] },
-    { category: "Tools", items: ["Figma", "VS Code", "Git & GitHub", "npm / Yarn", "Vercel"] },
+    { category: "Frontend", items: ["React", "Next.js", "JavaScript", "HTML", "Tailwind CSS"] },
+    { category: "Tools", items: ["Figma", "VS Code", "GitHub", "npm", "Vercel", "Framer", "Webflow", "Notion", "Jira", "ClickUp"] },
     { category: "Design", items: ["Wireframing", "Prototyping", "Design System", "Auto Layout", "Component Design"] }
   ];
 
@@ -102,7 +102,7 @@ export const AboutSection = () => {
                   {/* Profile Image */}
                   <div className="relative flex-shrink-0">
                     <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-4 border-primary/20 shadow-2xl transition-all duration-500 group-hover:border-primary/40 group-hover:scale-105 md:group-hover:scale-110 relative">
-                      <img src="/profile-logo.jpg" alt="LoopNexus" className="w-full h-full object-cover" />
+                      <img src="/profile-logo.jpg" alt="Satriya Bima" className="w-full h-full object-cover" />
                       <div className="absolute -bottom-2 -right-2 w-6 h-6 sm:w-8 sm:h-8 bg-green-500 rounded-full border-4 border-background flex items-center justify-center">
                         <div className="w-2 h-2 bg-green-300 rounded-full animate-pulse" />
                       </div>
@@ -111,7 +111,7 @@ export const AboutSection = () => {
 
                   {/* Achievements */}
                   <div className="flex-1 text-center md:text-left">
-                    <h2 className="text-2xl sm:text-3xl font-bold mb-1 sm:mb-2">LoopNexus</h2>
+                    <h2 className="text-2xl sm:text-3xl font-bold mb-1 sm:mb-2">Satriya Bima</h2>
                     <p className="text-primary text-base sm:text-lg font-semibold mb-3 sm:mb-4">UI UX Designer And Frontend Developer</p>
                     <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-4 sm:mb-6">
                       {achievements.map((achievement, index) => (
